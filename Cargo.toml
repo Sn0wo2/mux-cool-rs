@@ -162,3 +162,4 @@ unescaped_backticks = "warn"
 
 [dependencies]
 socksaddr = "0.0.5"
+tokio-util = { version = "0.7.20", features = ["codec"] }
