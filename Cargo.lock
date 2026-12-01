@@ -21,6 +21,12 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "1944426bf7d03f1d14f708785e4b33efd750b36d48a157b836b3efc15ede8e1d"
 
 [[package]]
+name = "hostname-validator"
+version = "1.1.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "f558a64ac9af88b5ba400d99b579451af0d39c6d360980045b91aac966d705e2"
+
+[[package]]
 name = "libc"
 version = "0.2.191"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -60,10 +66,11 @@ dependencies = [
 
 [[package]]
 name = "socksaddr"
-version = "0.0.5"
+version = "0.1.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2192ed0bbc633f39cce0e2171bdb3aec031825243457dfacbbccc96c586b4d28"
+checksum = "7ced3e567c8389502933e8628254adc636cb2cf41d5df2f0c5aeadabd7968c1b"
 dependencies = [
+ "hostname-validator",
  "thiserror",
 ]
 
